@@ -1,0 +1,7 @@
+# Secrets
+.env
+
+# Data exports & local artifacts
+*.csv
+__pycache__/
+*.pyc
